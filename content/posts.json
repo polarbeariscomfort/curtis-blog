@@ -1,6 +1,35 @@
 {
   "posts": [
     {
+      "title": "Outreach on Downing Site",
+      "date": "2026-12-01",
+      "tags": [],
+      "cover": "/images/uploads/ed2c5dcf-2a81-4fa0-9169-311f79376089.JPG",
+      "cover_caption": "Me and Asha at the stand!",
+      "photos": [
+        {
+          "image": "/images/uploads/IMG_0599.jpeg",
+          "caption": "Vegan Mince Pies"
+        },
+        {
+          "image": "/images/uploads/IMG_0603.jpeg",
+          "caption": "Data Graph"
+        },
+        {
+          "image": "/images/uploads/PB FOOD .png",
+          "caption": "Data polished"
+        }
+      ],
+      "body": "The most scary day of this outreach so far... Talking with other students.\n\nMe and Asha toughed the cold and set up a stall at Downing Site, giving away some delicious plant based mince pies and spreading animal welfare cheer. Every pie and percy pig we gave away, we also asked students to make a note of what % of the catering at Cambridge they would like to see as Plant Based. The results were really wonderful and actually better than I expected! For the purposes of persuading the University we mostly focus on the environmental benefits of eating plant based, many of the students however wanted to bring up the animal welfare arguments (which we of course welcomed :)",
+      "links": [
+        {
+          "label": "PB Instagram Post",
+          "url": "https://www.instagram.com/p/DglHhBRiDPs/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+        }
+      ],
+      "draft": false
+    },
+    {
       "title": "Plant Based Formal",
       "date": "2026-11-25",
       "tags": [],
