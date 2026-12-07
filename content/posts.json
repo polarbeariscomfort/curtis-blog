@@ -1,6 +1,27 @@
 {
   "posts": [
     {
+      "title": "Plant Based Formal",
+      "date": "2026-11-25",
+      "tags": [],
+      "cover": "/images/uploads/b4e4318b-d771-4547-9de2-073481cb513d.JPG",
+      "cover_caption": "Delicious vegan food, surrounded by lots of likeminded people!",
+      "photos": [
+        {
+          "image": "/images/uploads/IMG_0418.jpeg",
+          "caption": "Plant Based Wellington"
+        }
+      ],
+      "body": "The PB team organised and attended the all vegan food formal held at Queens' College Camrbidge. I had a really wonderful time and some challenging but important discussions with people of lots of different dietry preferences.",
+      "links": [
+        {
+          "label": "PB Formal on Instagram",
+          "url": "https://www.instagram.com/p/DgYBjUHEbxf/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=="
+        }
+      ],
+      "draft": false
+    },
+    {
       "title": "Vegan Carbonara",
       "date": "2026-11-05",
       "tags": [],
