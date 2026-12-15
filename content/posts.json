@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "title": "Developing Cambridge Signatures Tracker",
+      "date": "2026-12-08",
+      "tags": [
+        "Tracker"
+      ],
+      "cover": "/images/uploads/pb cam trackere.png",
+      "cover_caption": "Tracker Website",
+      "photos": [],
+      "body": "To help keep track of our progress with the different colleges around Cambridge I made a online tracker which highlights colleges and departments. This took a little while to get all the data in the right places but I think it really helps when presenting our current signatures to other academics!",
+      "links": [
+        {
+          "label": "Check out the website!",
+          "url": "https://pb-cam.netlify.app/"
+        }
+      ],
+      "draft": false
+    },
+    {
       "title": "Outreach on Downing Site",
       "date": "2026-12-01",
       "tags": [],
